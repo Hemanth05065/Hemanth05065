@@ -28,8 +28,8 @@
 <text x="500" y="155" fill="#eafff1" filter="url(#glow)">A.R. HEMANTH</text>
 </g>
 <g class="mono" font-size="22" text-anchor="middle" fill="#00ff66" filter="url(#glow)">
-<text class="sub" x="500" y="210">root@hemanth:~# ./ai_safety --trust<tspan class="cur">_</tspan></text>
-<text class="sub s2" x="500" y="210">root@hemanth:~# ./lora_sos --offgrid<tspan class="cur">_</tspan></text>
-<text class="sub s3" x="500" y="210">root@hemanth:~# ./ctf --capture<tspan class="cur">_</tspan></text>
+<text class="sub" x="500" y="210">superhemu2006@gmail.com ./ai_safety --trust<tspan class="cur">_</tspan></text>
+<text class="sub s2" x="500" y="210">superhemu2006@gmail.com ./lora_sos --offgrid<tspan class="cur">_</tspan></text>
+<text class="sub s3" x="500" y="210">superhemu2006@gmail.com ./ctf --capture<tspan class="cur">_</tspan></text>
 </g>
 </svg>
